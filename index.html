@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranjitha Rajashekar · Senior Product Manager</title>
+<meta name="claude:search" content="A one-page personal portfolio website for a senior product manager in AI and cloud security. Visitors read key results, a career timeline with the impact of each role, working principles and skills, then get in touch. Editorial style with an off-white ground, serif headlines and a teal accent, with a dark mode.">
+<meta name="description" content="Ranjitha Rajashekar, Senior Product Manager securing what's next across AI, cloud, network and SOC security. 12+ years in engineering, $29M+ in incremental revenue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#F7F5F0,#141412);--ink:light-dark(#1C1B19,#EDEAE3);--soft:light-dark(#4A4740,#C9C4B8);
+--mute:light-dark(#6B675E,#A39E93);--line:light-dark(#E2DED5,#2E2C28);--chip:light-dark(#D6D1C6,#3A3832);
+--acc:light-dark(#0F5C5A,#6CC0B9);--accInk:light-dark(#FFFFFF,#0B1F1E);--photo:light-dark(#E6E1D6,#24231F)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+h1,h2,h3,.serif{font-family:Newsreader,Georgia,serif;font-weight:400}
+h1,h2,h3,p{margin:0}
+em{font-style:italic}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:500;border:1px solid var(--ink);color:var(--ink)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--accInk)}
+.btn:hover{opacity:.88}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;height:72px}
+.brand{font-family:Newsreader,Georgia,serif;font-size:22px;color:var(--ink);text-decoration:none}
+nav{display:flex;align-items:center;gap:28px;font-size:15px}
+nav a{color:var(--soft);text-decoration:none}nav a:hover{color:var(--ink)}
+nav .btn{min-height:40px;padding:0 18px;color:var(--accInk)}
+.icon{width:44px;height:44px;border-radius:999px;border:1px solid var(--chip);background:transparent;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+#menu{display:none}
+
+.hero{display:flex;flex-wrap:wrap;gap:64px;align-items:center;padding:96px 0 72px}
+.hero>div:first-child{flex:999 1 520px}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.05;letter-spacing:-.02em}
+.hero h1 em,.contact h2 em{color:var(--acc)}
+.lead{margin-top:28px;max-width:600px;font-size:19px;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.photo{flex:1 1 280px;max-width:340px;aspect-ratio:4/5;background:var(--photo);border-radius:4px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font-family:Newsreader,Georgia,serif;font-size:72px;color:var(--mute)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.stats div{padding:28px 24px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font:400 48px/1 Newsreader,Georgia,serif}
+.stats span{display:block;margin-top:10px;font-size:14px;color:var(--mute)}
+
+section.block{padding-top:112px}
+.block h2{font-size:clamp(32px,4vw,44px);line-height:1.1}
+.num{font:400 28px/1.2 Newsreader,Georgia,serif;color:var(--acc)}
+.metric{text-align:right}
+.metric b{display:block;font:400 40px/1 Newsreader,Georgia,serif}
+.metric span{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
+
+.exp{display:flex;flex-wrap:wrap;gap:64px}
+.exp>div:first-child{flex:1 1 280px}
+.exp>div:last-child{flex:999 1 560px}
+.org{display:flex;justify-content:space-between;gap:16px;padding-bottom:12px;border-bottom:1px solid var(--ink);font-weight:600}
+.org+.role{margin-top:0}
+.org.next{margin-top:32px}
+.org span,.role span{color:var(--mute);font-size:15px;font-weight:400;text-align:right}
+.role{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pm{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:28px;padding:26px 0;border-bottom:1px solid var(--line)}
+.pm h3{font-size:24px;font-weight:500;line-height:1.25}
+.pm .tag{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.pm p{margin-top:8px;color:var(--soft);font-size:16px}
+.role small{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+
+.grp{margin-top:40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:32px}
+.card{display:block;margin:0;padding:28px;border:1px solid var(--line);border-radius:4px;color:var(--ink);text-decoration:none}
+a.card:hover{border-color:var(--acc)}
+.card h3{font-size:24px;font-weight:500;margin-bottom:8px}.card p{color:var(--soft);font-size:15px}
+.card>span{display:block;margin-top:16px;color:var(--acc);font-size:14px;font-weight:500}
+.card blockquote{margin:0;font:400 21px/1.4 Newsreader,Georgia,serif}
+.card figcaption{margin-top:16px;font-size:14px}.card figcaption span{display:block;color:var(--mute)}
+.principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:24px}
+.principles div{border-top:2px solid var(--acc);padding-top:20px}
+.principles h3{font-size:24px;font-weight:500;margin-bottom:8px}
+.principles p{font-size:15px;color:var(--soft)}
+
+.more{display:flex;flex-wrap:wrap;gap:48px;padding-top:96px}
+.more>div:first-child{flex:3 1 420px}.more>div+div{flex:2 1 300px;font-size:15px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--chip);border-radius:999px;padding:6px 14px;font-size:14px}
+.more p+p{margin-top:8px}.more p.grp{margin-top:32px}
+
+.contact{margin-top:112px;padding:88px 0;border-top:1px solid var(--ink);text-align:center}
+.contact h2{max-width:760px;margin:0 auto;font-size:clamp(34px,5vw,56px);line-height:1.1}
+.contact .ctas{justify-content:center}
+.contact .addr{margin-top:20px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:40px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+
+@media(max-width:860px){
+#menu{display:inline-flex}
+nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 20px}
+nav.open{display:flex}
+nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+nav .btn{margin-top:16px;border-bottom:0}
+.hero{padding:48px 0 40px;gap:32px}
+.photo{order:-1;flex:none;width:120px;height:120px;aspect-ratio:auto;border-radius:999px;font-size:40px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stats div{padding:20px 0 20px 16px;border-bottom:1px solid var(--line)}
+.stats div:nth-child(odd){border-left:0;padding-left:0}
+.stats b{font-size:36px}
+section.block{padding-top:64px}
+.pm{grid-template-columns:minmax(0,1fr);gap:10px;padding:22px 0}
+.metric{text-align:left;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.metric b{font-size:30px}
+.pm h3{font-size:21px}
+.exp{gap:24px}
+.role{flex-direction:column;gap:2px}.role span{text-align:left}
+.principles{grid-template-columns:minmax(0,1fr)}
+.more{padding-top:56px;gap:28px}
+.contact{margin-top:64px;padding:48px 0;text-align:left}
+.contact .ctas{justify-content:flex-start;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="#top">Ranjitha Rajashekar</a>
+<div style="display:flex;align-items:center;gap:12px">
+<nav id="nav" aria-label="Main">
+<a href="#experience">Experience</a>
+<a href="#approach">Approach</a>
+<a href="#writing">Writing</a>
+<a class="btn pri" href="#contact">Let's talk</a>
+</nav>
+<button class="icon" id="theme" aria-label="Switch light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+<button class="icon" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+</header>
+
+<main class="wrap">
+<section class="hero" id="top">
+<div>
+<p class="eyebrow">Senior Product Manager · Enterprise Security · Austin, TX</p>
+<h1>Securing <em>what's next.</em></h1>
+<p class="lead">I turn emerging security challenges into products customers adopt. Twelve years of engineering and five in product management across AI, cloud, network and SOC security give me the whole cybersecurity picture, from customer problem to shipped platform.</p>
+<div class="ctas">
+<a class="btn pri" href="#contact">Get in touch</a>
+<a class="btn" href="resume.pdf" download>Download résumé</a>
+</div>
+</div>
+<div class="photo" aria-hidden="true">RR<img id="headshot" src="headshot.jpg" alt=""></div>
+</section>
+
+<p class="eyebrow">Business impact</p>
+<section class="stats" aria-label="Business impact">
+<div><b>$29M+</b><span>incremental revenue across multiple products and portfolios</span></div>
+<div><b>$70M</b><span>revenue driven across MDR and Services</span></div>
+<div><b>1,300</b><span>customers served by MDR and Services</span></div>
+<div><b>140+</b><span>on-prem customers moved to the SaaS platform in 6 months</span></div>
+</section>
+<p class="eyebrow grp">Engineering &amp; R&amp;D leadership</p>
+<section class="stats" aria-label="Engineering and R&amp;D leadership">
+<div><b>12+ yrs</b><span>of software engineering experience</span></div>
+<div><b>30+</b><span>engineers led on one roadmap, with design, PMM and content teams</span></div>
+<div><b>10+</b><span>people onboarded and mentored in product management and engineering</span></div>
+<div><b>23%</b><span>productivity gain in teams' daily work from AI-powered tools</span></div>
+</section>
+
+<section class="block exp" id="experience">
+<div>
+<p class="eyebrow">Experience &amp; impact</p>
+<h2>From writing the code to <em>owning the product portfolio.</em></h2>
+</div>
+<div>
+<div class="org">TrendAI (Trend Micro)<span>2016 – 2026</span></div>
+<div id="pmRoles"></div>
+<div id="roles"></div>
+<div class="org next">Hewlett Packard, TippingPoint<span>2012 – 2016</span></div>
+<div class="role">Automation Engineer<span>IPS test automation</span></div>
+</div>
+</section>
+
+<section class="block" id="approach">
+<p class="eyebrow">How I work</p>
+<div class="principles" id="principles"></div>
+</section>
+
+<section class="block" id="voices" hidden>
+<p class="eyebrow">What colleagues say</p>
+<div class="cards" id="quotes"></div>
+</section>
+
+<section class="more" aria-label="Expertise and credentials">
+<div>
+<p class="eyebrow">Expertise</p>
+<div class="chips" id="skills"></div>
+</div>
+<div>
+<p class="eyebrow">Education &amp; certification</p>
+<p>M.S. Computer Science, University of Colorado Boulder</p>
+<p>B.E. Telecommunications, Siddaganga Institute of Technology</p>
+<p>Pragmatic Certified Product Manager</p>
+<p class="eyebrow grp">Achievements</p>
+<p>Trend Micro Rockstar Award, Innovation</p>
+<p>1st place, Trend Micro Hackathon</p>
+<p>3rd place, TrendAI Hackathon</p>
+<p>Sales Kick Off breakout session speaker, twice</p>
+</div>
+</section>
+
+<section class="block" id="writing" hidden>
+<p class="eyebrow">Writing</p>
+<h2>Thinking on <em>AI agent security.</em></h2>
+<div class="cards" id="articles"></div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Building something in <em>enterprise security?</em> Let's talk.</h2>
+<div class="ctas">
+<a class="btn pri" href="mailto:ranjitha.infy@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/ranjitha-r-857b8815/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="resume.pdf" download>Résumé (PDF)</a>
+<a class="btn" id="gh" href="#" target="_blank" rel="noopener" hidden>GitHub projects</a>
+</div>
+<p class="addr">ranjitha.infy@gmail.com</p>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Ranjitha Rajashekar</span><span>Austin, Texas</span></div></footer>
+
+<script>
+{
+const pmRoles=[ // [title, focus, story, metric, metric label]
+['Sr. Product Manager, AI Security','AI Risk Insights · AI-XDR · Exposure Mgmt','Defined strategy and roadmap for shadow AI discovery, risk assessment and prioritized remediation, with AI telemetry ingestion for behavioral analysis across AI apps and users.','50+','preview sign-ups in week one'],
+['Sr. Product Manager, Security Operations &amp; Services','MDR · SOCaaS','Expanded Managed Detection &amp; Response with third-party log integration and SIEM use cases, and launched a Cyber Risk &amp; Exposure Management service.','$70M','revenue across 1,300 customers'],
+['Sr. Product Manager, Cloud Security','CNAPP · CDR','Consolidated CSPM and other cloud security portfolios into a CNAPP offering, bringing in attack surface discovery and exposure management. Launched Cloud Detection &amp; Response and improved cloud security deployments.','$18M','incremental revenue in two quarters'],
+['Product Manager, Network Security','On-prem console to SaaS','Brought IPS console functionality to the SaaS platform, and worked on cloud network security and Cloud IPS.','140+','on-prem customers moved to SaaS in 6 months']];
+const roles=[ // [title, detail under title, right-hand note]
+['Sr. Software Engineer, Team Lead','Led 6 engineers as team lead and Scrum Master','Telemetry dashboard · PAYG app'],
+['Software Engineer','','Threat Protection System']];
+const principles=[
+['Start with the customer','Discovery, analyst input and competitive research before any roadmap.'],
+['Think like an engineer','Twelve years of building help me turn business bets into focused MVPs and make credible trade-offs with technical teams.'],
+['Collaborate for go-to-market','PMM, content writers, pre-sales, sales and stakeholders aligned from launch plan to field enablement.'],
+['Measure and close the loop','Revenue, engagement and adoption show what worked, and customer feedback flows back into the next iteration.']];
+const skills=['Product strategy &amp; vision','0→1 launches','Go-to-market','Pricing &amp; packaging','Customer discovery','Requirements prioritization','Cross-functional leadership','Influence without authority','Platform integration &amp; upsell','AI security','Shadow AI governance','Cloud security / CNAPP','Network security','XDR &amp; CDR','MDR &amp; SOC','SIEM','Exposure management'];
+// Fill these in to switch on the matching sections. Leave empty to keep them hidden.
+const articles=[ // ['Title','URL','One-line summary']
+['Beyond AI agent monitoring: detecting intent drift risk','https://www.linkedin.com/pulse/beyond-ai-agent-monitoring-detecting-intent-drift-risk-rajashekar-ca1rc/',''],
+['Would you trust an AI agent with the keys to your security?','https://www.linkedin.com/pulse/would-you-trust-ai-agent-keys-your-security-ranjitha-rajashekar-t4kfc/','']];
+const quotes=[];   // real quotes only: ['Quote text','Name','Title, relationship']
+const github='https://github.com/ranjitharaj12';
+const $=id=>document.getElementById(id);
+$('pmRoles').innerHTML=pmRoles.map(r=>`<article class="pm"><div><h3>${r[0]}</h3><span class="tag">${r[1]}</span><p>${r[2]}</p></div><div class="metric"><b>${r[3]}</b><span>${r[4]}</span></div></article>`).join('');
+$('roles').innerHTML=roles.map(r=>`<div class="role"><div>${r[0]}${r[1]?`<small>${r[1]}</small>`:''}</div><span>${r[2]}</span></div>`).join('');
+$('principles').innerHTML=principles.map(p=>`<div><h3>${p[0]}</h3><p>${p[1]}</p></div>`).join('');
+$('skills').innerHTML=skills.map(s=>`<span>${s}</span>`).join('');
+if(articles.length){$('writing').hidden=false;$('articles').innerHTML=articles.map(a=>`<a class="card" href="${a[1]}" target="_blank" rel="noopener"><h3>${a[0]}</h3><p>${a[2]||''}</p><span>Read on LinkedIn →</span></a>`).join('')}
+if(quotes.length){$('voices').hidden=false;$('quotes').innerHTML=quotes.map(q=>`<figure class="card"><blockquote>“${q[0]}”</blockquote><figcaption><b>${q[1]}</b><span>${q[2]}</span></figcaption></figure>`).join('')}
+if(github){const g=$('gh');g.href=github;g.hidden=false}
+
+const img=$('headshot');
+const hide=()=>img.remove();
+img.addEventListener('error',hide);
+if(img.complete&&!img.naturalWidth)hide();
+
+const menu=$('menu'),nav=$('nav');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+
+const root=document.documentElement;
+try{const t=localStorage.getItem('theme');if(t)root.dataset.theme=t}catch(e){}
+$('theme').addEventListener('click',()=>{
+const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+root.dataset.theme=dark?'light':'dark';
+try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}
+});
+}
+</script>
+</body>
+</html>
